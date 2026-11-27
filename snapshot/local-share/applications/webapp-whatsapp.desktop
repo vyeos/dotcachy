@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=WhatsApp
+Comment=Web app · web.whatsapp.com
+Exec=brave-origin "--app=https://web.whatsapp.com/"
+Icon=/home/vyeos/.local/share/icons/webapps/webapp-whatsapp.png
+Terminal=false
+Categories=Network;
+Keywords=webapp;

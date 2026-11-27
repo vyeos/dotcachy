@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Google Drive
+Comment=Web app · drive.google.com
+Exec=brave-origin "--app=https://drive.google.com/"
+Icon=/home/vyeos/.local/share/icons/webapps/webapp-google-drive.svg
+Terminal=false
+Categories=Network;
+Keywords=webapp;

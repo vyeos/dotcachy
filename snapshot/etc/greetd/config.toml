@@ -1,0 +1,6 @@
+[terminal]
+vt = 1
+
+[default_session]
+command = "/etc/greetd/vyeos/run.sh"
+user = "greeter"

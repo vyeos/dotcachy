@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MyCamu
+Comment=Web app · mycamu.com
+Exec=brave-origin "--app=https://mycamu.com/"
+Icon=/home/vyeos/.local/share/icons/webapps/webapp-mycamu.png
+Terminal=false
+Categories=Network;
+Keywords=webapp;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Outlook
+Comment=Web app · outlook.cloud.microsoft
+Exec=brave-origin "--app=https://outlook.cloud.microsoft/mail/?deeplink=mail%%2F"
+Icon=/home/vyeos/.local/share/icons/webapps/webapp-outlook.png
+Terminal=false
+Categories=Network;
+Keywords=webapp;

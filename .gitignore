@@ -22,6 +22,10 @@
 !/nvim/
 !/boot/
 !/cursors/
+!/snapshot/
+!/btop/
+!/xsettingsd/
+!/qt5ct/
 __pycache__/
 *.pyc
 noctalia/plugins-local/graphite/bin/

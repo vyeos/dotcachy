@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Simplenote
+Comment=Web app · app.simplenote.com
+Exec=brave-origin "--app=https://app.simplenote.com/"
+Icon=/home/vyeos/.local/share/icons/webapps/webapp-simplenote.png
+Terminal=false
+Categories=Network;
+Keywords=webapp;
